@@ -16,13 +16,17 @@ function showPage(pageId) {
     navItems.forEach(function(item) {
 
         item.classList.remove("active");
+        item.removeAttribute("aria-current");
 
         if (item.textContent.trim().toLowerCase() === pageId) {
             item.classList.add("active");
+            item.setAttribute("aria-current", "page");
         }
 
     });
 
+    const heading = selectedPage.querySelector("h1");
+    if (heading) { heading.setAttribute("tabindex", "-1"); heading.focus({preventScroll: true}); }
     window.scrollTo(0, 0);
 
 }

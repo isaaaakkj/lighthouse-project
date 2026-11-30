@@ -5,7 +5,7 @@
     --background: #f4f6f9;
     --white: #ffffff;
     --text: #334155;
-    --muted: #a0aec0;
+    --muted: #475569;
 }
 
 * {
@@ -243,7 +243,7 @@ h2 {
 
 footer {
     background-color: var(--primary);
-    color: var(--muted);
+    color: #cbd5e1;
     text-align: center;
     padding: 25px 0;
     font-size: 14px;
@@ -273,3 +273,7 @@ footer {
         font-size: 32px;
     }
 }
+
+nav button.nav-item { background: transparent; padding: 8px 4px; font: inherit; color: #fff; }
+nav button.nav-item:hover, nav button.nav-item.active { color: #60a5fa; }
+button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
